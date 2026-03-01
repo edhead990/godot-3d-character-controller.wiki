@@ -9,10 +9,10 @@ Movement
 - Jump
 - Dodge roll (maybe)
 - Ledges/Obstacles
- - Ledge grab
- - Shimmy
- - Mantle
- - Vault
+  - Ledge grab
+  - Shimmy
+  - Mantle
+  - Vault
 
 Camera Control
 - Rotation
